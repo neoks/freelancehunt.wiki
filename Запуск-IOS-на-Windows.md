@@ -15,5 +15,5 @@
 3) Подключаемся к Mac/макентош - [Connecting to the Mac](https://developer.xamarin.com/guides/ios/getting_started/installation/windows/connecting-to-mac/)
 
 Запуск:
-1) Выбираем "Debug" + "Любое устройства из списка"
-2) Собственно все :)
+1) Выбираем "Debug" и "Любое устройства из списка"
+2) Все :)
