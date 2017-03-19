@@ -1,7 +1,7 @@
 Требования:
-1) Windows 10 - (установленная или виртуальная в случаи запуска на Mac)
+1) Windows 10 - (установленная или виртуальная в случаи запуска на windows 7/8)
 2) Xamarin 4.* - https://www.xamarin.com/platform
-3) Visual Studio 2015 update 3 - (если у вас windows)
+3) Visual Studio 2015 update 3
 
 ***
 
